@@ -1,4 +1,4 @@
-![](file:///C:/Users/guny/Desktop/MeetUpClone/CookOff%20database%20Schema%20v2.PNG)
+![Image](file:///C:/Users/guny/Desktop/MeetUpClone/CookOff%20database%20Schema%20v2.PNG)
 
 ## `Users`
 | column name | data type | details | default | 

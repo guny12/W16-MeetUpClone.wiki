@@ -5,7 +5,7 @@ Cook Off is a website to allow users to meet chefs and experience their
 ## [Feature List](https://github.com/guny12/W16-MeetUpClone/wiki/Feature-List)
 List of features
 
-## [User Stories](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/User-Stories)
+## [User Stories](https://github.com/guny12/W16-MeetUpClone/wiki/User-Stories)
 List of User Stories
 
 ## [Database Schema](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/database-schema)

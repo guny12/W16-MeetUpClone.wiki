@@ -8,7 +8,7 @@ List of features
 ## [User Stories](https://github.com/guny12/W16-MeetUpClone/wiki/User-Stories)
 List of User Stories
 
-## [Database Schema](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/database-schema)
+## [Database Schema](https://github.com/guny12/W16-MeetUpClone/wiki/Database-Schema)
 Database schema detailing relationships
 
 ## [API Routes](https://github.com/guny12/W12-Remember-The-Milk-Clone/wiki/API-Routes)

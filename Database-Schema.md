@@ -65,7 +65,7 @@
 
 ## `UsersJoins`
 | column name | data type | details |default | 
-| :- | :- | :- |
+| :- | :- | :- | :- |
 | userId | integer | not null, foreign key references `Users` |
 | contactId | integer | not null, foreign key references `Users` |
 | createdAt | timestamp | not null | now | 

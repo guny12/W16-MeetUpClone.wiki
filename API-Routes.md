@@ -4,16 +4,17 @@ This web app uses the following API routes to dynamically update the page to cre
 ### `/api/session`
 - Login: `POST /api/session`
 - Signup `POST /api/users`
+- Get Current Session `GET /api/session`
 - Logout: `DELETE /api/session`
 
 
-### `/api/projects`
-- `POST /api/projects`
-- `PUT/PATCH /api/projects/:id`
-- `DELETE /api/projects/:id`
+### `/api/group`
+- `POST /api/groups`
+- `PUT/PATCH /api/:groupid`
+- `DELETE /api/:groupid`
 
-### `/api/tasks`
-- `POST /api/tasks`
+### `/api/Events`
+- `POST /api/:groupid/`
 - `PUT/PATCH /api/tasks/:id`
 - `DELETE /api/tasks/:id`
 

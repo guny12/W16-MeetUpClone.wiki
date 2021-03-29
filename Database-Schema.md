@@ -1,6 +1,4 @@
-
-
-## `Users`
+### `Users`
 | column name | data type | details | default | 
 | :- | :- | :- | :- |
 | id | serial | not null, primary key | |
@@ -11,8 +9,9 @@
 | hashedPassword | binary | not null |  |
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
+___
 
-## `Groups`
+### `Groups`
 | column name | data type | details | default | 
 | :- | :- | :- | :- |
 | id | serial | not null, primary key |  |
@@ -23,8 +22,8 @@
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
 | imgURL | varchar(255) | | |
-
-## `Events`
+___
+### `Events`
 | column name | data type | details | default | 
 | :- | :- | :- |  :- |
 | id | serial | not null, primary key |  |
@@ -39,8 +38,9 @@
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
 | imgURL | varchar(255) | | |
+___
 
-## `EventComments`
+### `EventComments`
 | column name | data type | details| default | 
 | :- | :- | :- | :- | 
 | id | serial | not null, primary key |  |
@@ -49,8 +49,9 @@
 | content | varchar(255) | not null |
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
+___
 
-## `GroupComments`
+### `GroupComments`
 | column name | data type | details| default | 
 | :- | :- | :- | :- | 
 | id | serial | not null, primary key |  |
@@ -59,8 +60,8 @@
 | content | varchar(255) | not null |
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
-
-## `EventAttendees`
+___
+### `EventAttendees`
 | column name | data type | details |default | 
 | :- | :- | :- | :- |
 | id | serial | not null, primary key |  |
@@ -68,8 +69,8 @@
 | eventId | integer | not null, foreign key references `Events` (many-to-many relationship)|
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
-
-## `UsersGroupsJoin`
+___
+### `UsersGroupsJoin`
 | column name | data type | details |default | 
 | :- | :- | :- | :- |
 | id | serial | not null, primary key |  |
@@ -77,8 +78,8 @@
 | groupId | integer | not null, foreign key references `Groups` (many-to-many relationship)
 | createdAt | date | not null | now | 
 | updatedAt | date | not null | now |
-
-## `Followers`
+___
+### `Followers`
 | column name | data type | details |default | 
 | :- | :- | :- | :- |
 | id | serial | not null, primary key |  |

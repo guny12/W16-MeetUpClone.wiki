@@ -1,7 +1,7 @@
 ### `/`
 #### Home page
 This page redirects to the landing page if a user is logged in, or redirects to login or signup page
-- `GET /`
+- `GET /` 
 ___
 
 ### USERS

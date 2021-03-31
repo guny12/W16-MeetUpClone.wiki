@@ -2,29 +2,30 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ### `/api/users`
-- Signup: `POST /api/users`
+- Signup: `POST`  `/api/users`
 
 ### `/api/session`
-- Login: `POST /api/session`
-- Logout: `DELETE /api/session`
-- Get Current Session: `GET /api/session`
+- Login: `POST`  `/api/session`
+- Logout: `DELETE`  `/api/session`
+- Get Current Session: `GET`  `/api/session`
 
 ### `/api/groups`
-- `GET /api/groups`
-- `POST /api/groups`
+- Get Groups: `GET`  `/api/groups`
 
 ### `/api/:groupid`
-- `GET /api/:groupid`
-- `PUT/PATCH /api/:groupid`
-- `DELETE /api/:groupid`
+- Get a single Group: `GET` `/api/:groupid`
+- Create a Group: `POST`  `/api/:groupid`
+- Edit a Group: `PUT/PATCH`  `/api/:groupid`
+- Delete a Group: `DELETE`  `/api/:groupid`
 
 ### /api/:groupId/:eventId`
-- `GET /api/:groupId/:eventId`
-- `POST /api/:groupId/:eventId`
-- `PUT/PATCH /api/:groupId/:eventId`
-- `DELETE /api/:groupId/:eventId`
+-Get a single Event:  `GET` `/api/:groupId/:eventId`
+-Create a Event: `POST` `/api/:groupId/:eventId`
+-Edit a Event: `PUT/PATCH` `/api/:groupId/:eventId`
+-Delete a Event: `DELETE` `/api/:groupId/:eventId`
 
 ### `/api/comments`
-- `POST /api/comments`
-- `PUT/PATCH /api/comments/:id`
-- `DELETE /api/comments/:id`
+-Get Comments: `Get`  `/api/comments`
+-Create a Comment: `POST`  `/api/comments`
+-Edit a Comment: `PUT/PATCH`  `/api/comments/:id`
+-Delete a Comment: `DELETE`  `/api/comments/:id`

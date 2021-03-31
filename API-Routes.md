@@ -9,10 +9,12 @@ This web app uses the following API routes to dynamically update the page to cre
 - Logout: `DELETE /api/session`
 - Get Current Session: `GET /api/session`
 
-### `/api/group`
+### `/api/groups`
 - `GET /api/groups`
 - `POST /api/groups`
-- `GET /api/groups/:id`
+
+### `/api/:groupid`
+- `GET /api/:groupid`
 - `PUT/PATCH /api/:groupid`
 - `DELETE /api/:groupid`
 

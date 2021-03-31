@@ -18,7 +18,7 @@ This web app uses the following API routes to dynamically update the page to cre
 - Edit a Group: `PUT/PATCH`  `/api/:groupid`
 - Delete a Group: `DELETE`  `/api/:groupid`
 
-### /api/:groupId/:eventId`
+### `/api/:groupId/:eventId`
 - Get a single Event:  `GET` `/api/:groupId/:eventId`
 - Create a Event: `POST` `/api/:groupId/:eventId`
 - Edit a Event: `PUT/PATCH` `/api/:groupId/:eventId`

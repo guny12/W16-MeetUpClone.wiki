@@ -19,13 +19,13 @@ This web app uses the following API routes to dynamically update the page to cre
 - Delete a Group: `DELETE`  `/api/:groupid`
 
 ### /api/:groupId/:eventId`
--Get a single Event:  `GET` `/api/:groupId/:eventId`
--Create a Event: `POST` `/api/:groupId/:eventId`
--Edit a Event: `PUT/PATCH` `/api/:groupId/:eventId`
--Delete a Event: `DELETE` `/api/:groupId/:eventId`
+- Get a single Event:  `GET` `/api/:groupId/:eventId`
+- Create a Event: `POST` `/api/:groupId/:eventId`
+- Edit a Event: `PUT/PATCH` `/api/:groupId/:eventId`
+- Delete a Event: `DELETE` `/api/:groupId/:eventId`
 
 ### `/api/comments`
--Get Comments: `Get` `/api/comments`
--Create a Comment: `POST` `/api/comments`
--Edit a Comment: `PUT/PATCH` `/api/comments/:id`
--Delete a Comment: `DELETE` `/api/comments/:id`
+- Get Comments: `Get` `/api/comments`
+- Create a Comment: `POST` `/api/comments`
+- Edit a Comment: `PUT/PATCH` `/api/comments/:id`
+- Delete a Comment: `DELETE` `/api/comments/:id`

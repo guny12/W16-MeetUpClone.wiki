@@ -10,8 +10,9 @@ This web app uses the following API routes to dynamically update the page to cre
 - Get Current Session: `GET /api/session`
 
 ### `/api/group`
-- `GET /api/group`
-- `POST /api/group`
+- `GET /api/groups`
+- `POST /api/groups`
+- `GET /api/groups/:id`
 - `PUT/PATCH /api/:groupid`
 - `DELETE /api/:groupid`
 

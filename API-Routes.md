@@ -13,8 +13,8 @@ This web app uses the following API routes to dynamically update the page to cre
 - `GET /api/groups`
 - `POST /api/groups`
 - `GET /api/groups/:id`
-- `PUT/PATCH /api/groups/:groupid`
-- `DELETE /api/groups/:groupid`
+- `PUT/PATCH /api/:groupid`
+- `DELETE /api/:groupid`
 
 ### /api/:groupId/:eventId`
 - `GET /api/:groupId/:eventId`

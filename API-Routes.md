@@ -12,8 +12,8 @@ ______
 
 ______
 ### `/api/groups`
-- Get Groups: `GET`  `/api/groups`
-
+- Get Joined Groups: `GET`  `/api/groups`
+- Get Un-Joined Groups: `GET`  `/api/groups/new`
 ______
 ### `/api/:groupid`
 - Get a single Group: `GET` `/api/:groupid`

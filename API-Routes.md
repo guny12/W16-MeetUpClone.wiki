@@ -17,7 +17,7 @@ ______
 ______
 ### `/api/:groupid`
 - Get a single Group: `GET` `/api/:groupid`
-- Create a Group: `POST`  `/api
+- Create a Group: `POST`  `/api`
 - Edit a Group: `PUT/PATCH`  `/api/:groupid`
 - Delete a Group: `DELETE`  `/api/:groupid`
 

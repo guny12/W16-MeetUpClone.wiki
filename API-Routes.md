@@ -15,6 +15,7 @@ ______
 - Get Joined and UnJoined Groups: `GET` `/api/groups`
 - Join a Group `Post`  `/api/groups`
 
+_____
 ### `/api/events`
 - Get Joined and UnJoined Events: `GET` `/api/events`
 - Join a Event `Post`  `/api/events`

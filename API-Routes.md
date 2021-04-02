@@ -28,10 +28,10 @@ ______
 
 ______
 ### `/api/:groupId/:eventId`
-- Get a single Event:  `GET` `/api/:groupId/:eventId`
-- Create a Event: `POST` `/api/:groupId/:eventId`
-- Edit a Event: `PUT/PATCH` `/api/:groupId/:eventId`
-- Delete a Event: `DELETE` `/api/:groupId/:eventId`
+- Get a single Event:  `GET` `/api/:groupid/:eventid`
+- Create a Event: `POST` `/api/:groupid/:eventid`
+- Edit a Event: `PUT/PATCH` `/api/:groupid/:eventid`
+- Delete a Event: `DELETE` `/api/:groupid/:eventid`
 
 ______
 ### `/api/comments`

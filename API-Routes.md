@@ -13,12 +13,12 @@ ______
 ______
 ### `/api/groups`
 - Get Joined and UnJoined Groups: `GET` `/api/groups`
-- Join a Group `Post`  `/api/groups`
+- Join a Group (updates Join Table) `Post`  `/api/groups`
 
 _____
 ### `/api/events`
 - Get Joined and UnJoined Events: `GET` `/api/events`
-- Join a Event `Post`  `/api/events`
+- Join a Event (updates Join Table) `Post`  `/api/events`
 ______
 ### `/api/:groupid`
 - Get a single Group: `GET` `/api/:groupid`
